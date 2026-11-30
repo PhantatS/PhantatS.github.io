@@ -1,10 +1,10 @@
 # CIA/AIC Triad
 
-## นิยามตาม CISSP
+## นิยามตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary#c)
 
 > Security model with the three security concepts of confidentiality, integrity, and availability make up the CIA Triad. It is also sometimes referred to as the AIC Triad.
 
-## นิยามตาม NIST Glossary
+## นิยามตาม [NIST Glossary](https://csrc.nist.gov/glossary/term/CIA)
 
 - **C** = Confidentiality assurance
 - **I** = Integrity assurance
